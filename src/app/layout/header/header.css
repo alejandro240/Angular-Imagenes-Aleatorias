@@ -1,0 +1,10 @@
+header {
+  border: 1px solid #333;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: normal;
+}

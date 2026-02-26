@@ -1,0 +1,73 @@
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0;
+  width: fit-content;
+}
+
+.login input {
+  padding: 5px 8px;
+  font-size: 14px;
+  border: 1px solid #999;
+}
+
+.login button {
+  padding: 4px 10px;
+  font-size: 13px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.welcome {
+  padding: 8px 0 12px 0;
+  font-size: 14px;
+}
+
+.content {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 120px;
+  flex-shrink: 0;
+}
+
+.thumbnail {
+  width: 110px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid #555;
+  display: block;
+}
+
+.sidebar button {
+  padding: 4px 10px;
+  font-size: 13px;
+  cursor: pointer;
+  width: fit-content;
+  margin-top: 2px;
+}
+
+.main-image {
+  flex: 1;
+  border: 1px solid #555;
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  max-height: 420px;
+}

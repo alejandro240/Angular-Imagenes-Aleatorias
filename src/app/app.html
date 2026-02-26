@@ -1,0 +1,24 @@
+<app-header></app-header>
+
+<div class="login" [hidden]="isLoggedIn">
+  <input type="text" [(ngModel)]="username" placeholder="Nombre de usuario" />
+  <button (click)="onLogin()">Iniciar sesión</button>
+</div>
+
+<div [hidden]="!isLoggedIn">
+  <p class="welcome">Bienvenido/a <em>{{ username }}</em></p>
+  <div class="content">
+    <div class="sidebar">
+      <img [src]="IMG_PATH + imgFiles[0]" class="thumbnail" />
+      <img [src]="IMG_PATH + imgFiles[1]" class="thumbnail" />
+      <img [src]="IMG_PATH + imgFiles[2]" class="thumbnail" />
+      <img [src]="IMG_PATH + imgFiles[3]" class="thumbnail" />
+      <button (click)="onSelectRandom()">Seleccionar</button>
+    </div>
+    <div class="main-image">
+      <img [src]="imgFile" />
+    </div>
+  </div>
+</div>
+
+<router-outlet />
